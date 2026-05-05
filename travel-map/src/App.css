@@ -1,0 +1,132 @@
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+  background: #f5efe4;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  padding: 14px 28px;
+  background: linear-gradient(135deg, #3b3028 0%, #4a3d33 50%, #3e342c 100%);
+  color: #f0e8db;
+  flex-shrink: 0;
+  box-shadow: 0 2px 24px rgba(0, 0, 0, 0.18);
+  z-index: 20;
+  gap: 16px;
+  border-bottom: 1px solid #5a4d40;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #f5eee0;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-icon {
+  font-size: 26px;
+  filter: drop-shadow(0 1px 2px rgba(0,0,0,0.3));
+}
+
+.app-subtitle {
+  margin: 0 0 0 4px;
+  font-size: 13px;
+  color: rgba(245, 238, 224, 0.55);
+  font-weight: 400;
+  padding-left: 16px;
+  border-left: 1px solid rgba(245, 238, 224, 0.2);
+  letter-spacing: 1px;
+}
+
+.app-main {
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+}
+
+/* ---- 图例 ---- */
+.city-legend {
+  position: absolute;
+  bottom: 24px;
+  right: 24px;
+  background: rgba(255, 253, 248, 0.94);
+  backdrop-filter: blur(8px);
+  border: 1px solid #d9cfbf;
+  border-radius: 10px;
+  padding: 12px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  z-index: 10;
+  pointer-events: none;
+  font-size: 12px;
+  color: #6b5e4f;
+  font-weight: 500;
+}
+
+.city-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.city-legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.city-legend-dot.visited {
+  background: linear-gradient(135deg, #c49a6c, #b8845c);
+  box-shadow: 0 0 6px rgba(184, 132, 92, 0.35);
+}
+
+.city-legend-dot.province {
+  background: linear-gradient(135deg, #d4a870, #c49a6c);
+  box-shadow: 0 0 6px rgba(196, 154, 108, 0.3);
+}
+
+/* ---- 移动端 ---- */
+@media (max-width: 768px) {
+  .app-header {
+    padding: 10px 14px;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .app-header h1 {
+    font-size: 17px;
+    letter-spacing: 1px;
+    gap: 6px;
+  }
+
+  .header-icon {
+    font-size: 20px;
+  }
+
+  .app-subtitle {
+    font-size: 11px;
+    padding-left: 10px;
+    border-left: none;
+    width: 100%;
+    letter-spacing: 0;
+  }
+
+  .city-legend {
+    bottom: 12px;
+    right: 12px;
+    padding: 10px 14px;
+    gap: 6px;
+    font-size: 11px;
+    border-radius: 8px;
+  }
+}
